@@ -185,7 +185,7 @@ void button_update()
 void smoke_update()
 {
   int smoke = analogRead(smokePin);
-  if (smoke > 70) snoop_dog = true;
+  if (smoke > 60) snoop_dog = true;
   else snoop_dog = false;
 }
 
